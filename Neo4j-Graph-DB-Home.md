@@ -1,1 +1,1 @@
-Welcome to the graphdb wiki!
+Welcome to the Graph DB Wiki.  
