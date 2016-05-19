@@ -1,1 +1,1 @@
-Welcome to the Graph DB Wiki.  
+Welcome to the Graph DB Wiki.  Learn more about the Neo4j Graph DB Repository [Wiki](https://github.com/cupkes/graphdb.wiki.git).
